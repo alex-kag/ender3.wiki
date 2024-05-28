@@ -1,1 +1,1 @@
-Welcome to the ender3 wiki!
+Добро пожаловать на wiki посвященной принтерам ender3 V3, V3 KE, V3 SE
